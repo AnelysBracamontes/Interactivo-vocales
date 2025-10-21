@@ -1,0 +1,62 @@
+{
+  "title": "vocales",
+  "author": "Emily Anelys Bracamontes Granados (Maestra), Jatziry Alejandra Moreno Garcia (Maestra), Melissa Guadalupe Ruiz Altamirano (Maestra)",
+  "school": "Universidad de sonora (Caborca)",
+  "date": "15/10/25",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areaCodes": [
+    "exp"
+  ],
+  "areas": {
+    "es": "Ciencias experimentales"
+  },
+  "levelCodes": [
+    "PRI"
+  ],
+  "levels": {
+    "es": "Primaria (6-12)"
+  },
+  "description": {
+    "es": "Actividad de refuerzo para el tema de las materias primas"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "vocales.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 16,
+  "totalSize": 424309,
+  "files": [
+    "arbolpng.png",
+    "cuadernillo_imprimible_de_las_vocales_llamativo_y_blanco_y_negro__1_-resized.jpg",
+    "e.jpg",
+    "elefantepng-resized.jpg",
+    "favicon.ico",
+    "i.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "iglesiapng.png",
+    "images.png",
+    "imsmanifest.xml",
+    "index.html",
+    "o.jpg",
+    "oso_png-resized.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "u.jpg",
+    "uva_animada.jpg",
+    "vocales.jclic",
+    "vocales.jclic.js"
+  ]
+}
